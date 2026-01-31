@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberGuard India | Awareness & Reporting</title>
+    <style>
+        :root {
+            --primary: #002147;
+            --accent: #ff4b2b;
+            --light: #f4f7f6;
+            --dark: #1a1a1a;
+        }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; line-height: 1.6; background: var(--light); color: var(--dark); }
+        
+        /* Header & Emergency Banner */
+        .emergency-bar { background: var(--accent); color: white; text-align: center; padding: 10px; font-weight: bold; position: sticky; top: 0; z-index: 1000; }
+        header { background: var(--primary); color: white; padding: 2rem 5%; text-align: center; }
+        
+        /* Layout */
+        .container { max-width: 1100px; margin: auto; padding: 20px; display: grid; grid-template-columns: 2fr 1fr; gap: 20px; }
+        section { background: white; padding: 25px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        
+        /* Elements */
+        .btn { display: inline-block; background: var(--accent); color: white; padding: 12px 25px; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 10px; }
+        .btn:hover { background: #e63e1f; }
+        .helpline-card { background: #eef2f3; border-left: 5px solid var(--primary); padding: 15px; margin: 10px 0; }
+        h2 { color: var(--primary); border-bottom: 2px solid #ddd; padding-bottom: 10px; }
+        
+        @media (max-width: 768px) { .container { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <div class="emergency-bar">
+        🚨 CYBER FRAUD? CALL <span style="font-size: 1.2rem;">1930</span> IMMEDIATELY (National Helpline)
+    </div>
+
+    <header>
+        <h1>CyberGuard India Portal</h1>
+        <p>Empowering Citizens and Organizations against Cyber Threats</p>
+    </header>
+
+    <div class="container">
+        <main>
+            <section id="training">
+                <h2>🏢 Training for Organizations</h2>
+                <p>Equip your team with the skills to identify phishing, social engineering, and ransomware attacks.</p>
+                <ul>
+                    <li><strong>ISEA Training:</strong> Government-backed certification for employees. <br><a href="https://www.isea.gov.in" target="_blank">Visit ISEA Portal</a></li>
+                    <li><strong>CyTrain (NCRB):</strong> Massive Open Online Courses for cyber hygiene. <br><a href="https://cytrain.ncrb.gov.in" target="_blank">Access CyTrain</a></li>
+                </ul>
+                <a href="#" class="btn">Request Corporate Workshop</a>
+            </section>
+
+            <section id="alerts">
+                <h2>⚠️ Latest Threat Advisories (CERT-In)</h2>
+                <div id="threat-feed">
+                    <p>• <strong>High Severity:</strong> New vulnerability found in Android Chrome. Update immediately.</p>
+                    <p>• <strong>Advisory:</strong> Beware of "Electricity Bill" WhatsApp scams targeting Indian users.</p>
+                    <p>• <strong>Alert:</strong> Ransomware targeting SMBs in the finance sector.</p>
+                </div>
+                <small>Source: Indian Computer Emergency Response Team (CERT-In)</small>
+            </section>
+        </main>
+
+        <aside>
+            <section>
+                <h2>Official Helplines</h2>
+                <div class="helpline-card">
+                    <strong>Financial Fraud</strong>
+                    <p>Dial: 1930</p>
+                </div>
+                <div class="helpline-card">
+                    <strong>Web Reporting</strong>
+                    <p><a href="https://cybercrime.gov.in" target="_blank">cybercrime.gov.in</a></p>
+                </div>
+                <div class="helpline-card">
+                    <strong>Malware Removal</strong>
+                    <p><a href="https://www.csk.gov.in" target="_blank">Cyber Swachhta Kendra</a></p>
+                </div>
+            </section>
+            
+            <section style="background: var(--primary); color: white;">
+                <h3>Did You Know?</h3>
+                <p>"Reporting a cyber crime within the first 2 hours (The Golden Hour) increases the chance of recovering your money by 80%."</p>
+            </section>
+        </aside>
+    </div>
+
+    <footer style="text-align: center; padding: 20px; color: #666;">
+        <p>© 2026 Cybersecurity Awareness Hub | Dedicated to a Safer Digital India</p>
+    </footer>
+
+</body>
+</html>
